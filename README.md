@@ -1,35 +1,74 @@
-<h1 align="center">Hi 👋, I'm Arun Balakrishnan</h1>
-<h3 align="center">A passionate full stack developer from India</h3>
+<img src="assets/banner.svg" alt="Arun Balakrishnan, Python Backend Developer and Automation Engineer" width="100%">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dev-arun7&label=Profile%20views&color=0e75b6&style=flat" alt="dev-arun7" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dev-arun7" alt="dev-arun7" /></a> </p>
-
-- 👨‍💻 All of my projects are available at [https://github.com/dev-arun7](https://github.com/dev-arun7)
-
-- 💬 Ask me about **Python, Django, Leetcode**
-
-- 📫 How to reach me **123arunbalakrishnan@gmail.com**
-
-- ⚡ Fun fact **I love photography**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/linkedin.com/in/dev-arun7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/dev-arun7" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/arun_balakrishnan7/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/arun_balakrishnan7/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/channel/ucyneokfhkh1jkqqia9eibug" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/channel/ucyneokfhkh1jkqqia9eibug" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/arun_balakrishnan/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/arun_balakrishnan/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/dev-arun7">LinkedIn</a> &nbsp;/&nbsp;
+  <a href="https://leetcode.com/u/arun_balakrishnan/">LeetCode</a> &nbsp;/&nbsp;
+  <a href="mailto:123arunbalakrishnan@gmail.com">Email</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<br>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/https://buymeacoffee.com/arun_balakrishnan"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://buymeacoffee.com/arun_balakrishnan" /></a></p><br><br>
+```python
+class Arun:
+    role     = "Software Developer (Python & Automation) @ Stigya"
+    builds   = ["data pipelines", "Android RPA", "REST APIs", "internal tools"]
+    learning = "AI agents: RAG, LangGraph, MCP"
+    path     = "self-taught, by building real things"
+```
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dev-arun7&show_icons=true&locale=en&layout=compact" alt="dev-arun7" /></p>
+## What I build
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dev-arun7&show_icons=true&locale=en" alt="dev-arun7" /></p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dev-arun7&" alt="dev-arun7" /></p>
+**🕸️ Web data pipelines**<br>
+Amazon Seller Central scraping with Selenium and Playwright: ASIN extraction and deal tracking, delivered to CSV and Google Sheets.
 
+</td>
+<td width="50%" valign="top">
+
+**📱 Android automation**<br>
+Parallel emulator fleets with Appium, ADB and Genymotion, with per-device configuration and OCR for changing screens.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**⚙️ Backends and APIs**<br>
+Django and DRF services on PostgreSQL, with Pandas pipelines and automated reports and alerts.
+
+</td>
+<td valign="top">
+
+**📊 Internal tools**<br>
+Dashboards for rebate tracking, inventory analytics, shipping monitoring and product catalogues.
+
+</td>
+</tr>
+</table>
+
+## Now exploring: AI agents
+
+```text
+LLMs ─▶ LangChain ─▶ Agents ─▶ RAG ─▶ LangGraph ─▶ Multi-agent + MCP ─▶ Production
+```
+
+I wrote down the whole path as a 29-section roadmap, with a practice build for each section. **[Follow along →](ROADMAP.md)**
+
+## Stack
+
+**Core** &nbsp; `Python` `Django` `DRF` `PostgreSQL` `SQL`<br>
+**Automation** &nbsp; `Playwright` `Selenium` `Appium` `ADB` `Genymotion` `PyAutoGUI` `OCR`<br>
+**Data** &nbsp; `Pandas` `SQLAlchemy` `MongoDB`<br>
+**Web** &nbsp; `JavaScript` `AngularJS` `jQuery` `HTML` `CSS` `Bootstrap`<br>
+**Ops** &nbsp; `Linux` `GitHub Actions` `AWS EC2` `Route 53`
+
+## Before this
+
+Full Stack Developer at **Brototype** (2023 – 2024). Earlier, I worked in instrumentation, IT administration and robotics training, so I'm comfortable with hardware as well as code.
+
+---
+
+<p align="center"><sub>If you do it twice, script it.</sub></p>
