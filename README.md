@@ -4,6 +4,8 @@
   <a href="https://linkedin.com/in/dev-arun7"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&amp;logo=linkedin&amp;logoColor=5eead4" alt="LinkedIn"></a>&nbsp;
   <a href="https://leetcode.com/u/arun_balakrishnan/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=flat-square&amp;logo=leetcode&amp;logoColor=5eead4" alt="LeetCode"></a>&nbsp;
   <a href="mailto:123arunbalakrishnan@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&amp;logo=gmail&amp;logoColor=818cf8" alt="Email"></a>
+  <br>
+  <sub><code>123arunbalakrishnan@gmail.com</code></sub>
 </p>
 
 ```python
