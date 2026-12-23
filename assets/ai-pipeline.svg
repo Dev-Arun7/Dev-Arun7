@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="196" viewBox="0 0 1000 196" role="img" aria-label="Agentic AI pipeline: LLMs, Prompt, RAG, LangGraph, MCP, Agents, Evals">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="pAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <clipPath id="pClip">
+      <rect width="1000" height="196" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    .p-flow {
+      stroke-dasharray: 4 6;
+      animation: pDash 1.1s linear infinite;
+    }
+    .p-cursor {
+      animation: pBlink 1.1s steps(1) infinite;
+    }
+    .s1 { animation: stagePulse 7s ease-in-out infinite 0s; }
+    .s2 { animation: stagePulse 7s ease-in-out infinite 1s; }
+    .s3 { animation: stagePulse 7s ease-in-out infinite 2s; }
+    .s4 { animation: stagePulse 7s ease-in-out infinite 3s; }
+    .s5 { animation: stagePulse 7s ease-in-out infinite 4s; }
+    .s6 { animation: stagePulse 7s ease-in-out infinite 5s; }
+    .s7 { animation: stagePulse 7s ease-in-out infinite 6s; }
+
+    @keyframes pDash {
+      to { stroke-dashoffset: -20; }
+    }
+    @keyframes pBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes stagePulse {
+      0%, 18%, 100% { stroke: #30363d; fill: #161b22; }
+      7% { stroke: #5eead4; fill: #13222b; }
+      12% { stroke: #818cf8; fill: #191d32; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .p-flow, .p-cursor, .s1, .s2, .s3, .s4, .s5, .s6, .s7 { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#pClip)">
+    <rect width="1000" height="196" fill="url(#pBg)"/>
+
+    <!-- Header prompt line -->
+    <text class="mono" x="28" y="34" font-size="13.5"><tspan fill="#5eead4">arun@debian</tspan><tspan fill="#8b949e">:~/ai$</tspan><tspan fill="#c9d1d9"> run_pipeline --graph=agentic --trace=langsmith </tspan><tspan class="p-cursor" fill="#5eead4">&#x258c;</tspan></text>
+    <text class="mono" x="972" y="34" font-size="12" fill="#8b949e" text-anchor="end">end-to-end</text>
+
+    <line x1="28" y1="48" x2="972" y2="48" stroke="#30363d" stroke-opacity="0.65"/>
+
+    <!-- Animated connector arrows (between 7 boxes: w=114, gap=24, start x=28) -->
+    <g fill="none" stroke="url(#pAccent)" stroke-width="2" stroke-linecap="round">
+      <line class="p-flow" x1="142" y1="100" x2="166" y2="100"/>
+      <line class="p-flow" x1="280" y1="100" x2="304" y2="100"/>
+      <line class="p-flow" x1="418" y1="100" x2="442" y2="100"/>
+      <line class="p-flow" x1="556" y1="100" x2="580" y2="100"/>
+      <line class="p-flow" x1="694" y1="100" x2="718" y2="100"/>
+      <line class="p-flow" x1="832" y1="100" x2="856" y2="100"/>
+    </g>
+
+    <!-- Stage cards -->
+    <g stroke-width="1.5">
+      <rect class="s1" x="28"  y="68" width="114" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+      <rect class="s2" x="166" y="68" width="114" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+      <rect class="s3" x="304" y="68" width="114" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+      <rect class="s4" x="442" y="68" width="114" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+      <rect class="s5" x="580" y="68" width="114" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+      <rect class="s6" x="718" y="68" width="114" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+      <rect class="s7" x="856" y="68" width="114" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+    </g>
+
+    <!-- Stage titles -->
+    <g class="sans" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">
+      <text x="85"  y="96">LLMs</text>
+      <text x="223" y="96">Prompts</text>
+      <text x="361" y="96">RAG</text>
+      <text x="499" y="96">LangGraph</text>
+      <text x="637" y="96">MCP</text>
+      <text x="775" y="96">Agents</text>
+      <text x="913" y="96">Evals</text>
+    </g>
+
+    <!-- Stage sublabels -->
+    <g class="mono" font-size="10.8" fill="#8b949e" text-anchor="middle">
+      <text x="85"  y="117">tokens · stream</text>
+      <text x="223" y="117">react · cot</text>
+      <text x="361" y="117">crag · self-rag</text>
+      <text x="499" y="117">state · hitl</text>
+      <text x="637" y="117">stdio · sse</text>
+      <text x="775" y="117">multi · deep</text>
+      <text x="913" y="117">judge · safe</text>
+    </g>
+
+    <!-- Compact bottom keyword strip -->
+    <text class="mono" x="500" y="168" font-size="12" fill="#8b949e" text-anchor="middle">
+      <tspan fill="#5eead4">patterns:</tspan> reflexion · checkpointers · sql-agents · middleware · skills · guardrails · prompt-injection defense
+    </text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="998.5" height="194.5" rx="13.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>

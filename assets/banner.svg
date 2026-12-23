@@ -1,44 +1,175 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Arun Balakrishnan, Python backend developer and automation engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Arun Balakrishnan — AI Engineer, Python Backend &amp; Automation">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b2e"/>
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#161b2e"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#818cf8"/>
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
+    <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#30363d" fill-opacity="0.45"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="340" rx="18"/>
+    </clipPath>
   </defs>
-  <style>
-    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
-    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-    .flow{stroke-dasharray:4 8;animation:flow 1.2s linear infinite}
-    .cursor{animation:blink 1.1s steps(1) infinite}
-    @keyframes flow{to{stroke-dashoffset:-24}}
-    @keyframes blink{50%{opacity:0}}
-    @media (prefers-reduced-motion:reduce){.flow,.cursor{animation:none}}
-  </style>
-  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
-  <text class="mono" x="72" y="86" font-size="18" fill="#5eead4">$ whoami</text>
-  <rect class="cursor" x="170" y="70" width="10" height="20" fill="#5eead4"/>
-  <text class="sans" x="70" y="164" font-size="54" font-weight="700" fill="#f0f6fc">Arun Balakrishnan</text>
-  <rect x="72" y="188" width="88" height="5" rx="2.5" fill="url(#accent)"/>
-  <text class="sans" x="72" y="236" font-size="23" fill="#c9d1d9">Python Backend Developer · Automation Engineer</text>
-  <text class="sans" x="72" y="274" font-size="18" fill="#8b949e">Backends, browsers, Android devices and now AI agents.</text>
 
-  <g fill="none" stroke="url(#accent)" stroke-width="2">
-    <path class="flow" d="M870 90 C940 90 930 170 990 170"/>
-    <path class="flow" d="M870 170 H990"/>
-    <path class="flow" d="M870 250 C940 250 930 170 990 170"/>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    .cursor {
+      animation: blink 1.05s steps(1) infinite;
+    }
+    .flow-in {
+      stroke-dasharray: 5 9;
+      animation: dashFlow 1.3s linear infinite;
+    }
+    .flow-out {
+      stroke-dasharray: 5 9;
+      animation: dashFlow 1.3s linear infinite;
+      animation-delay: -0.65s;
+    }
+    .hub-pulse {
+      transform-origin: 916px 194px;
+      animation: pulseRing 3.2s ease-in-out infinite;
+    }
+    .status-dot {
+      animation: statusBlink 2.4s ease-in-out infinite;
+    }
+    .bar-glow {
+      animation: barShift 4s ease-in-out infinite;
+    }
+    .node-a { animation: nodeGlow 3.6s ease-in-out infinite; }
+    .node-b { animation: nodeGlow 3.6s ease-in-out infinite 0.6s; }
+    .node-c { animation: nodeGlow 3.6s ease-in-out infinite 1.2s; }
+    .node-d { animation: nodeGlow 3.6s ease-in-out infinite 1.8s; }
+    .node-e { animation: nodeGlow 3.6s ease-in-out infinite 2.4s; }
+    .node-f { animation: nodeGlow 3.6s ease-in-out infinite 3.0s; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -28; }
+    }
+    @keyframes pulseRing {
+      0%, 100% { transform: scale(0.95); opacity: 0.55; }
+      50% { transform: scale(1.12); opacity: 0.95; }
+    }
+    @keyframes statusBlink {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes barShift {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { stroke: #30363d; }
+      50% { stroke: #5eead4; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .flow-in, .flow-out, .hub-pulse, .status-dot, .bar-glow,
+      .node-a, .node-b, .node-c, .node-d, .node-e, .node-f {
+        animation: none;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base card & subtle dot grid -->
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+
+    <!-- Subtle top terminal window bar -->
+    <rect width="1200" height="42" fill="#161b22" fill-opacity="0.88"/>
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#30363d" stroke-width="1"/>
+    <circle cx="28" cy="21" r="6" fill="#ff5f56" fill-opacity="0.85"/>
+    <circle cx="48" cy="21" r="6" fill="#ffbd2e" fill-opacity="0.85"/>
+    <circle cx="68" cy="21" r="6" fill="#27c93f" fill-opacity="0.85"/>
+    <text class="mono" x="96" y="26" font-size="13.5" fill="#8b949e">arun@debian:~ — python3 agent.py</text>
+
+    <!-- Right status indicator -->
+    <circle class="status-dot" cx="1096" cy="21" r="4.5" fill="#5eead4"/>
+    <text class="mono" x="1110" y="26" font-size="12.5" fill="#5eead4">online</text>
+
+    <!-- Ambient glow behind central hub -->
+    <circle class="hub-pulse" cx="916" cy="194" r="105" fill="url(#hubGlow)"/>
+
+    <!-- Left identity block -->
+    <text class="mono" x="62" y="102" font-size="17"><tspan fill="#5eead4">arun@debian</tspan><tspan fill="#8b949e">:~$</tspan><tspan fill="#c9d1d9"> whoami </tspan><tspan class="cursor" fill="#5eead4">&#x258c;</tspan></text>
+
+    <text class="sans" x="60" y="176" font-size="54" font-weight="700" fill="#f0f6fc" letter-spacing="-0.8">Arun Balakrishnan</text>
+
+    <rect class="bar-glow" x="62" y="198" width="116" height="5" rx="2.5" fill="url(#accent)"/>
+
+    <text class="sans" x="62" y="242" font-size="22" font-weight="500" fill="#c9d1d9">AI Engineer · Python Backend · Automation</text>
+    <text class="mono" x="62" y="280" font-size="15.5" fill="#8b949e">
+      <tspan fill="#818cf8">&gt;&gt;&gt;</tspan> agents · rag · mcp · linux · hardware
+    </text>
+
+    <!-- Subtle vertical divider -->
+    <line x1="654" y1="84" x2="654" y2="298" stroke="#30363d" stroke-opacity="0.55" stroke-dasharray="3 6"/>
+
+    <!-- Animated flow paths: inputs -> python hub -->
+    <g fill="none" stroke="url(#flowGrad)" stroke-width="2" stroke-linecap="round">
+      <path class="flow-in" d="M 796 116 C 836 116, 826 194, 858 194"/>
+      <path class="flow-in" d="M 796 194 L 858 194"/>
+      <path class="flow-in" d="M 796 272 C 836 272, 826 194, 858 194"/>
+    </g>
+
+    <!-- Animated flow paths: python hub -> AI outputs -->
+    <g fill="none" stroke="url(#flowGrad)" stroke-width="2" stroke-linecap="round">
+      <path class="flow-out" d="M 974 194 C 1006 194, 996 116, 1036 116"/>
+      <path class="flow-out" d="M 974 194 L 1036 194"/>
+      <path class="flow-out" d="M 974 194 C 1006 194, 996 272, 1036 272"/>
+    </g>
+
+    <!-- Left input nodes -->
+    <g fill="#161b22" stroke-width="1.5">
+      <rect class="node-a" x="688" y="96" width="108" height="40" rx="10" stroke="#30363d"/>
+      <rect class="node-b" x="688" y="174" width="108" height="40" rx="10" stroke="#30363d"/>
+      <rect class="node-c" x="688" y="252" width="108" height="40" rx="10" stroke="#30363d"/>
+    </g>
+    <g class="mono" font-size="14.5" fill="#c9d1d9" text-anchor="middle">
+      <text x="742" y="121">linux</text>
+      <text x="742" y="199">browser</text>
+      <text x="742" y="277">android</text>
+    </g>
+
+    <!-- Right AI output nodes -->
+    <g fill="#161b22" stroke-width="1.5">
+      <rect class="node-d" x="1036" y="96" width="108" height="40" rx="10" stroke="#30363d"/>
+      <rect class="node-e" x="1036" y="174" width="108" height="40" rx="10" stroke="#30363d"/>
+      <rect class="node-f" x="1036" y="252" width="108" height="40" rx="10" stroke="#30363d"/>
+    </g>
+    <g class="mono" font-size="14.5" fill="#c9d1d9" text-anchor="middle">
+      <text x="1090" y="121">agents</text>
+      <text x="1090" y="199">rag</text>
+      <text x="1090" y="277">mcp</text>
+    </g>
+
+    <!-- Central Python hub -->
+    <rect x="858" y="160" width="116" height="68" rx="14" fill="#161b2e" stroke="url(#accent)" stroke-width="2"/>
+    <text class="mono" x="916" y="191" font-size="16" font-weight="700" fill="#f0f6fc" text-anchor="middle">python</text>
+    <text class="mono" x="916" y="213" font-size="11.5" fill="#5eead4" text-anchor="middle">core engine</text>
   </g>
-  <g fill="#161b22" stroke="#30363d">
-    <rect x="740" y="68" width="130" height="44" rx="10"/>
-    <rect x="740" y="148" width="130" height="44" rx="10"/>
-    <rect x="740" y="228" width="130" height="44" rx="10"/>
-    <rect x="990" y="138" width="140" height="64" rx="14" stroke="#818cf8"/>
-  </g>
-  <g class="mono" font-size="16" fill="#c9d1d9" text-anchor="middle">
-    <text x="805" y="96">browser</text>
-    <text x="805" y="176">android</text>
-    <text x="805" y="256">api</text>
-    <text x="1060" y="176" fill="#f0f6fc">python</text>
-  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="17.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
 </svg>
