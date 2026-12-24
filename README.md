@@ -7,12 +7,18 @@
 </p>
 
 ```python
-class Arun:
-    role    = "Software Developer & AI Engineer"
-    os      = "Debian · GNOME · Terminal"
-    builds  = ["AI agents", "RAG systems", "MCP servers", "Android RPA", "REST APIs"]
-    core    = ["Python", "Django", "LangChain", "LangGraph", "PostgreSQL"]
-    roots   = "IoT · Arduino · Sensors · Hardware"
+class Arun(BaseModel):
+    role: str = "Software Developer & AI Engineer"
+    os: str = "Debian Linux · GNOME · Terminal · SSH"
+    builds: list[str] = ["AI agents", "RAG systems", "MCP servers", "Android RPA", "REST APIs"]
+    core: list[str] = ["Python", "Django", "LangChain", "LangGraph", "PostgreSQL"]
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.focus = "Agentic AI · RAG · MCP · Evals & Security"
+        self.automation = "Playwright · Selenium · Appium · ADB"
+        self.roots = ["IoT", "Arduino", "Sensors", "Hardware"]
+        print("I don't just use AI. I build the systems behind it.")
 ```
 
 ## What I build
