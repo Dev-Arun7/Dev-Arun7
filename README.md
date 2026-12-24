@@ -8,10 +8,10 @@
 
 ```python
 class Arun(BaseModel):
-    role: str = "Software Developer & AI Engineer"
-    os: str = "Debian Linux · GNOME · Terminal · SSH"
-    builds: list[str] = ["AI agents", "RAG systems", "MCP servers", "Android RPA", "REST APIs"]
-    core: list[str] = ["Python", "Django", "LangChain", "LangGraph", "PostgreSQL"]
+    role = "Software Developer & AI Engineer"
+    os = "Debian Linux · GNOME · Terminal · SSH"
+    builds = ["AI agents", "RAG systems", "MCP servers", "Android RPA", "REST APIs"]
+    core = ["Python", "Django", "LangChain", "LangGraph", "PostgreSQL"]
 
     def __init__(self) -> None:
         super().__init__()
