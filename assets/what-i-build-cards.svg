@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="418" viewBox="0 0 1000 418" role="img" aria-label="What I build: AI Agents, RAG Systems, MCP Tooling, Evals and Security, Web and Android Automation, Backends and Data">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.06"/>
+    </linearGradient>
+    <clipPath id="cOuter">
+      <rect width="1000" height="418" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .pill { fill: #0d1117; stroke: #2b3545; stroke-width: 1; }
+    .pill-hi { fill: #12262e; stroke: #2d5c63; stroke-width: 1; }
+    .pill-in { fill: #1b1e36; stroke: #40467a; stroke-width: 1; }
+    .card-1 { animation: cardPulse 12s ease-in-out infinite 0s; }
+    .card-2 { animation: cardPulse 12s ease-in-out infinite 2s; }
+    .card-3 { animation: cardPulse 12s ease-in-out infinite 4s; }
+    .card-4 { animation: cardPulse 12s ease-in-out infinite 6s; }
+    .card-5 { animation: cardPulse 12s ease-in-out infinite 8s; }
+    .card-6 { animation: cardPulse 12s ease-in-out infinite 10s; }
+    .dot-live { animation: dotPulse 2.4s ease-in-out infinite; }
+    @keyframes cardPulse {
+      0%, 16%, 100% { stroke: #30363d; }
+      7% { stroke: #5eead4; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card-1, .card-2, .card-3, .card-4, .card-5, .card-6, .dot-live { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#cOuter)">
+    <rect width="1000" height="418" fill="url(#cBg)"/>
+
+    <!-- Card 1: ~/agents.py (x=18, y=18) -->
+    <g transform="translate(18, 18)">
+      <rect class="card-1" width="474" height="118" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+      <path d="M12 0 H462 A12 12 0 0 1 474 12 V30 H0 V12 A12 12 0 0 1 12 0 Z" fill="url(#cTop)"/>
+      <line x1="0" y1="30" x2="474" y2="30" stroke="#30363d" stroke-opacity="0.8"/>
+      <circle cx="16" cy="15" r="3.6" fill="#ff5f56" fill-opacity="0.85"/>
+      <circle cx="29" cy="15" r="3.6" fill="#ffbd2e" fill-opacity="0.85"/>
+      <circle cx="42" cy="15" r="3.6" fill="#27c93f" fill-opacity="0.85"/>
+      <text class="mono" x="56" y="19.5" font-size="12.5" font-weight="600" fill="#f0f6fc">~/agents.py</text>
+      <text class="mono" x="458" y="19" font-size="11" fill="#5eead4" text-anchor="end">AI &amp; Deep Agents</text>
+      <!-- Row A -->
+      <rect class="pill-hi" x="16" y="44" width="56" height="26" rx="6"/>
+      <text class="mono" x="44" y="61" font-size="11.5" fill="#5eead4" text-anchor="middle">ReAct</text>
+      <rect class="pill-in" x="80" y="44" width="84" height="26" rx="6"/>
+      <text class="mono" x="122" y="61" font-size="11.5" fill="#c4b5fd" text-anchor="middle">LangGraph</text>
+      <rect class="pill" x="172" y="44" width="82" height="26" rx="6"/>
+      <text class="mono" x="213" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">reflexion</text>
+      <rect class="pill" x="262" y="44" width="96" height="26" rx="6"/>
+      <text class="mono" x="310" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">multi-agent</text>
+      <rect class="pill" x="366" y="44" width="52" height="26" rx="6"/>
+      <text class="mono" x="392" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">HITL</text>
+      <!-- Row B -->
+      <rect class="pill" x="16" y="78" width="108" height="26" rx="6"/>
+      <text class="mono" x="70" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">checkpointers</text>
+      <rect class="pill" x="132" y="78" width="88" height="26" rx="6"/>
+      <text class="mono" x="176" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">SQL agents</text>
+      <rect class="pill" x="228" y="78" width="88" height="26" rx="6"/>
+      <text class="mono" x="272" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">middleware</text>
+      <rect class="pill" x="324" y="78" width="120" height="26" rx="6"/>
+      <text class="mono" x="384" y="95" font-size="11.5" fill="#8b949e" text-anchor="middle">decision-models</text>
+    </g>
+
+    <!-- Card 2: ~/rag.py (x=508, y=18) -->
+    <g transform="translate(508, 18)">
+      <rect class="card-2" width="474" height="118" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+      <path d="M12 0 H462 A12 12 0 0 1 474 12 V30 H0 V12 A12 12 0 0 1 12 0 Z" fill="url(#cTop)"/>
+      <line x1="0" y1="30" x2="474" y2="30" stroke="#30363d" stroke-opacity="0.8"/>
+      <circle cx="16" cy="15" r="3.6" fill="#ff5f56" fill-opacity="0.85"/>
+      <circle cx="29" cy="15" r="3.6" fill="#ffbd2e" fill-opacity="0.85"/>
+      <circle cx="42" cy="15" r="3.6" fill="#27c93f" fill-opacity="0.85"/>
+      <text class="mono" x="56" y="19.5" font-size="12.5" font-weight="600" fill="#f0f6fc">~/rag.py</text>
+      <text class="mono" x="458" y="19" font-size="11" fill="#818cf8" text-anchor="end">RAG &amp; Knowledge</text>
+      <!-- Row A -->
+      <rect class="pill-hi" x="16" y="44" width="90" height="26" rx="6"/>
+      <text class="mono" x="61" y="61" font-size="11.5" fill="#5eead4" text-anchor="middle">embeddings</text>
+      <rect class="pill-in" x="114" y="44" width="76" height="26" rx="6"/>
+      <text class="mono" x="152" y="61" font-size="11.5" fill="#c4b5fd" text-anchor="middle">Pinecone</text>
+      <rect class="pill-in" x="198" y="44" width="78" height="26" rx="6"/>
+      <text class="mono" x="237" y="61" font-size="11.5" fill="#c4b5fd" text-anchor="middle">ChromaDB</text>
+      <rect class="pill" x="284" y="44" width="76" height="26" rx="6"/>
+      <text class="mono" x="322" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">crawling</text>
+      <rect class="pill" x="368" y="44" width="76" height="26" rx="6"/>
+      <text class="mono" x="406" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">chunking</text>
+      <!-- Row B -->
+      <rect class="pill" x="16" y="78" width="106" height="26" rx="6"/>
+      <text class="mono" x="69" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">grounded gen</text>
+      <rect class="pill-hi" x="130" y="78" width="54" height="26" rx="6"/>
+      <text class="mono" x="157" y="95" font-size="11.5" fill="#5eead4" text-anchor="middle">CRAG</text>
+      <rect class="pill" x="192" y="78" width="78" height="26" rx="6"/>
+      <text class="mono" x="231" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">Self-RAG</text>
+      <rect class="pill" x="278" y="78" width="106" height="26" rx="6"/>
+      <text class="mono" x="331" y="95" font-size="11.5" fill="#8b949e" text-anchor="middle">Adaptive RAG</text>
+    </g>
+
+    <!-- Card 3: ~/mcp.py (x=18, y=150) -->
+    <g transform="translate(18, 150)">
+      <rect class="card-3" width="474" height="118" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+      <path d="M12 0 H462 A12 12 0 0 1 474 12 V30 H0 V12 A12 12 0 0 1 12 0 Z" fill="url(#cTop)"/>
+      <line x1="0" y1="30" x2="474" y2="30" stroke="#30363d" stroke-opacity="0.8"/>
+      <circle cx="16" cy="15" r="3.6" fill="#ff5f56" fill-opacity="0.85"/>
+      <circle cx="29" cy="15" r="3.6" fill="#ffbd2e" fill-opacity="0.85"/>
+      <circle cx="42" cy="15" r="3.6" fill="#27c93f" fill-opacity="0.85"/>
+      <text class="mono" x="56" y="19.5" font-size="12.5" font-weight="600" fill="#f0f6fc">~/mcp.py</text>
+      <text class="mono" x="458" y="19" font-size="11" fill="#5eead4" text-anchor="end">MCP &amp; Tooling</text>
+      <!-- Row A -->
+      <rect class="pill-hi" x="16" y="44" width="72" height="26" rx="6"/>
+      <text class="mono" x="52" y="61" font-size="11.5" fill="#5eead4" text-anchor="middle">FastMCP</text>
+      <rect class="pill" x="96" y="44" width="56" height="26" rx="6"/>
+      <text class="mono" x="124" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">stdio</text>
+      <rect class="pill" x="160" y="44" width="90" height="26" rx="6"/>
+      <text class="mono" x="205" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">HTTP / SSE</text>
+      <rect class="pill-in" x="258" y="44" width="98" height="26" rx="6"/>
+      <text class="mono" x="307" y="61" font-size="11.5" fill="#c4b5fd" text-anchor="middle">MCP adapter</text>
+      <!-- Row B -->
+      <rect class="pill-hi" x="16" y="78" width="80" height="26" rx="6"/>
+      <text class="mono" x="56" y="95" font-size="11.5" fill="#5eead4" text-anchor="middle">SKILL.md</text>
+      <rect class="pill-in" x="104" y="78" width="78" height="26" rx="6"/>
+      <text class="mono" x="143" y="95" font-size="11.5" fill="#c4b5fd" text-anchor="middle">Pydantic</text>
+      <rect class="pill" x="190" y="78" width="138" height="26" rx="6"/>
+      <text class="mono" x="259" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">structured output</text>
+      <rect class="pill" x="336" y="78" width="90" height="26" rx="6"/>
+      <text class="mono" x="381" y="95" font-size="11.5" fill="#8b949e" text-anchor="middle">resources</text>
+    </g>
+
+    <!-- Card 4: ~/security.py (x=508, y=150) -->
+    <g transform="translate(508, 150)">
+      <rect class="card-4" width="474" height="118" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+      <path d="M12 0 H462 A12 12 0 0 1 474 12 V30 H0 V12 A12 12 0 0 1 12 0 Z" fill="url(#cTop)"/>
+      <line x1="0" y1="30" x2="474" y2="30" stroke="#30363d" stroke-opacity="0.8"/>
+      <circle cx="16" cy="15" r="3.6" fill="#ff5f56" fill-opacity="0.85"/>
+      <circle cx="29" cy="15" r="3.6" fill="#ffbd2e" fill-opacity="0.85"/>
+      <circle cx="42" cy="15" r="3.6" fill="#27c93f" fill-opacity="0.85"/>
+      <text class="mono" x="56" y="19.5" font-size="12.5" font-weight="600" fill="#f0f6fc">~/security.py</text>
+      <text class="mono" x="458" y="19" font-size="11" fill="#818cf8" text-anchor="end">Evals &amp; Security</text>
+      <!-- Row A -->
+      <rect class="pill-in" x="16" y="44" width="84" height="26" rx="6"/>
+      <text class="mono" x="58" y="61" font-size="11.5" fill="#c4b5fd" text-anchor="middle">LangSmith</text>
+      <rect class="pill" x="108" y="44" width="86" height="26" rx="6"/>
+      <text class="mono" x="151" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">LLM-judge</text>
+      <rect class="pill-hi" x="202" y="44" width="90" height="26" rx="6"/>
+      <text class="mono" x="247" y="61" font-size="11.5" fill="#5eead4" text-anchor="middle">guardrails</text>
+      <rect class="pill" x="300" y="44" width="118" height="26" rx="6"/>
+      <text class="mono" x="359" y="61" font-size="11.5" fill="#8b949e" text-anchor="middle">hallucinations</text>
+      <!-- Row B -->
+      <rect class="pill" x="16" y="78" width="132" height="26" rx="6"/>
+      <text class="mono" x="82" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">prompt-injection</text>
+      <rect class="pill" x="156" y="78" width="52" height="26" rx="6"/>
+      <text class="mono" x="182" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">SQLi</text>
+      <rect class="pill" x="216" y="78" width="46" height="26" rx="6"/>
+      <text class="mono" x="239" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">XSS</text>
+      <rect class="pill" x="270" y="78" width="52" height="26" rx="6"/>
+      <text class="mono" x="296" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">RBAC</text>
+      <rect class="pill" x="330" y="78" width="52" height="26" rx="6"/>
+      <text class="mono" x="356" y="95" font-size="11.5" fill="#8b949e" text-anchor="middle">SSRF</text>
+    </g>
+
+    <!-- Card 5: ~/automation.py (x=18, y=282) -->
+    <g transform="translate(18, 282)">
+      <rect class="card-5" width="474" height="118" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+      <path d="M12 0 H462 A12 12 0 0 1 474 12 V30 H0 V12 A12 12 0 0 1 12 0 Z" fill="url(#cTop)"/>
+      <line x1="0" y1="30" x2="474" y2="30" stroke="#30363d" stroke-opacity="0.8"/>
+      <circle cx="16" cy="15" r="3.6" fill="#ff5f56" fill-opacity="0.85"/>
+      <circle cx="29" cy="15" r="3.6" fill="#ffbd2e" fill-opacity="0.85"/>
+      <circle cx="42" cy="15" r="3.6" fill="#27c93f" fill-opacity="0.85"/>
+      <text class="mono" x="56" y="19.5" font-size="12.5" font-weight="600" fill="#f0f6fc">~/automation.py</text>
+      <text class="mono" x="458" y="19" font-size="11" fill="#5eead4" text-anchor="end">Web &amp; Android RPA</text>
+      <!-- Row A -->
+      <rect class="pill-hi" x="16" y="44" width="90" height="26" rx="6"/>
+      <text class="mono" x="61" y="61" font-size="11.5" fill="#5eead4" text-anchor="middle">Playwright</text>
+      <rect class="pill" x="114" y="44" width="76" height="26" rx="6"/>
+      <text class="mono" x="152" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">Selenium</text>
+      <rect class="pill-in" x="198" y="44" width="66" height="26" rx="6"/>
+      <text class="mono" x="231" y="61" font-size="11.5" fill="#c4b5fd" text-anchor="middle">Appium</text>
+      <rect class="pill" x="272" y="44" width="48" height="26" rx="6"/>
+      <text class="mono" x="296" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">ADB</text>
+      <rect class="pill" x="328" y="44" width="92" height="26" rx="6"/>
+      <text class="mono" x="374" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">Genymotion</text>
+      <!-- Row B -->
+      <rect class="pill" x="16" y="78" width="84" height="26" rx="6"/>
+      <text class="mono" x="58" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">PyAutoGUI</text>
+      <rect class="pill" x="108" y="78" width="48" height="26" rx="6"/>
+      <text class="mono" x="132" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">OCR</text>
+      <rect class="pill" x="164" y="78" width="112" height="26" rx="6"/>
+      <text class="mono" x="220" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">device fleets</text>
+      <rect class="pill" x="284" y="78" width="118" height="26" rx="6"/>
+      <text class="mono" x="343" y="95" font-size="11.5" fill="#8b949e" text-anchor="middle">data pipelines</text>
+    </g>
+
+    <!-- Card 6: ~/backend.py (x=508, y=282) -->
+    <g transform="translate(508, 282)">
+      <rect class="card-6" width="474" height="118" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+      <path d="M12 0 H462 A12 12 0 0 1 474 12 V30 H0 V12 A12 12 0 0 1 12 0 Z" fill="url(#cTop)"/>
+      <line x1="0" y1="30" x2="474" y2="30" stroke="#30363d" stroke-opacity="0.8"/>
+      <circle cx="16" cy="15" r="3.6" fill="#ff5f56" fill-opacity="0.85"/>
+      <circle cx="29" cy="15" r="3.6" fill="#ffbd2e" fill-opacity="0.85"/>
+      <circle cx="42" cy="15" r="3.6" fill="#27c93f" fill-opacity="0.85"/>
+      <text class="mono" x="56" y="19.5" font-size="12.5" font-weight="600" fill="#f0f6fc">~/backend.py</text>
+      <text class="mono" x="458" y="19" font-size="11" fill="#818cf8" text-anchor="end">Backends &amp; Data</text>
+      <!-- Row A -->
+      <rect class="pill-hi" x="16" y="44" width="66" height="26" rx="6"/>
+      <text class="mono" x="49" y="61" font-size="11.5" fill="#5eead4" text-anchor="middle">Django</text>
+      <rect class="pill-in" x="90" y="44" width="48" height="26" rx="6"/>
+      <text class="mono" x="114" y="61" font-size="11.5" fill="#c4b5fd" text-anchor="middle">DRF</text>
+      <rect class="pill-hi" x="146" y="44" width="90" height="26" rx="6"/>
+      <text class="mono" x="191" y="61" font-size="11.5" fill="#5eead4" text-anchor="middle">PostgreSQL</text>
+      <rect class="pill" x="244" y="44" width="66" height="26" rx="6"/>
+      <text class="mono" x="277" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">Pandas</text>
+      <rect class="pill" x="318" y="44" width="86" height="26" rx="6"/>
+      <text class="mono" x="361" y="61" font-size="11.5" fill="#c9d1d9" text-anchor="middle">REST APIs</text>
+      <!-- Row B -->
+      <rect class="pill" x="16" y="78" width="92" height="26" rx="6"/>
+      <text class="mono" x="62" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">SQLAlchemy</text>
+      <rect class="pill" x="116" y="78" width="72" height="26" rx="6"/>
+      <text class="mono" x="152" y="95" font-size="11.5" fill="#c9d1d9" text-anchor="middle">MongoDB</text>
+      <rect class="pill" x="196" y="78" width="104" height="26" rx="6"/>
+      <text class="mono" x="248" y="95" font-size="11.5" fill="#8b949e" text-anchor="middle">auto-reports</text>
+      <rect class="pill" x="308" y="78" width="92" height="26" rx="6"/>
+      <text class="mono" x="354" y="95" font-size="11.5" fill="#8b949e" text-anchor="middle">dashboards</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="998.5" height="416.5" rx="15.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>

@@ -10,15 +10,30 @@
       <stop offset="50%" stop-color="#38bdf8"/>
       <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
-    <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="flowGrad" gradientUnits="userSpaceOnUse" x1="796" y1="0" x2="1036" y2="0">
       <stop offset="0%" stop-color="#5eead4" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#818cf8" stop-opacity="0.9"/>
     </linearGradient>
+    <filter id="glowPacket" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.28"/>
-      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.12"/>
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
+    <!-- Connector paths shared by dashed lines and animateMotion packets -->
+    <path id="pIn1" d="M 796 116 C 834 116, 826 178, 858 178"/>
+    <path id="pIn2" d="M 796 194 L 858 194"/>
+    <path id="pIn3" d="M 796 272 C 834 272, 826 210, 858 210"/>
+    <path id="pOut1" d="M 974 178 C 1006 178, 998 116, 1036 116"/>
+    <path id="pOut2" d="M 974 194 L 1036 194"/>
+    <path id="pOut3" d="M 974 210 C 1006 210, 998 272, 1036 272"/>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#30363d" fill-opacity="0.45"/>
     </pattern>
@@ -43,9 +58,9 @@
       animation: dashFlow 1.3s linear infinite;
       animation-delay: -0.65s;
     }
-    .hub-pulse {
+    .hub-ring {
       transform-origin: 916px 194px;
-      animation: pulseRing 3.2s ease-in-out infinite;
+      animation: radarRing 2.6s ease-out infinite;
     }
     .status-dot {
       animation: statusBlink 2.4s ease-in-out infinite;
@@ -67,9 +82,9 @@
     @keyframes dashFlow {
       to { stroke-dashoffset: -28; }
     }
-    @keyframes pulseRing {
-      0%, 100% { transform: scale(0.95); opacity: 0.55; }
-      50% { transform: scale(1.12); opacity: 0.95; }
+    @keyframes radarRing {
+      0% { transform: scale(1); opacity: 0.6; }
+      100% { transform: scale(1.22); opacity: 0; }
     }
     @keyframes statusBlink {
       0%, 100% { opacity: 0.45; }
@@ -84,7 +99,7 @@
       50% { stroke: #5eead4; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .cursor, .flow-in, .flow-out, .hub-pulse, .status-dot, .bar-glow,
+      .cursor, .flow-in, .flow-out, .hub-ring, .status-dot, .bar-glow,
       .node-a, .node-b, .node-c, .node-d, .node-e, .node-f {
         animation: none;
       }
@@ -109,7 +124,7 @@
     <text class="mono" x="1110" y="26" font-size="12.5" fill="#5eead4">online</text>
 
     <!-- Ambient glow behind central hub -->
-    <circle class="hub-pulse" cx="916" cy="194" r="105" fill="url(#hubGlow)"/>
+    <circle cx="916" cy="194" r="105" fill="url(#hubGlow)"/>
 
     <!-- Left identity block -->
     <text class="mono" x="62" y="102" font-size="17"><tspan fill="#5eead4">arun@debian</tspan><tspan fill="#8b949e">:~$</tspan><tspan fill="#c9d1d9"> whoami </tspan><tspan class="cursor" fill="#5eead4">&#x258c;</tspan></text>
@@ -126,18 +141,25 @@
     <!-- Subtle vertical divider -->
     <line x1="654" y1="84" x2="654" y2="298" stroke="#30363d" stroke-opacity="0.55" stroke-dasharray="3 6"/>
 
-    <!-- Animated flow paths: inputs -> python hub -->
-    <g fill="none" stroke="url(#flowGrad)" stroke-width="2" stroke-linecap="round">
-      <path class="flow-in" d="M 796 116 C 836 116, 826 194, 858 194"/>
-      <path class="flow-in" d="M 796 194 L 858 194"/>
-      <path class="flow-in" d="M 796 272 C 836 272, 826 194, 858 194"/>
+    <!-- Animated flow paths: all 6 dashed lines visible (userSpaceOnUse gradient) -->
+    <g fill="none" stroke="url(#flowGrad)" stroke-width="1.8" stroke-linecap="round">
+      <use href="#pIn1" class="flow-in"/>
+      <use href="#pIn2" class="flow-in"/>
+      <use href="#pIn3" class="flow-in"/>
+      <use href="#pOut1" class="flow-out"/>
+      <use href="#pOut2" class="flow-out"/>
+      <use href="#pOut3" class="flow-out"/>
     </g>
 
-    <!-- Animated flow paths: python hub -> AI outputs -->
-    <g fill="none" stroke="url(#flowGrad)" stroke-width="2" stroke-linecap="round">
-      <path class="flow-out" d="M 974 194 C 1006 194, 996 116, 1036 116"/>
-      <path class="flow-out" d="M 974 194 L 1036 194"/>
-      <path class="flow-out" d="M 974 194 C 1006 194, 996 272, 1036 272"/>
+    <!-- Glowing moving data packets along all 6 paths -->
+    <g filter="url(#glowPacket)">
+      <circle r="3.4" fill="#5eead4"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0s"><mpath href="#pIn1"/></animateMotion></circle>
+      <circle r="3.4" fill="#38bdf8"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.5s"><mpath href="#pIn2"/></animateMotion></circle>
+      <circle r="3.4" fill="#5eead4"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1.0s"><mpath href="#pIn3"/></animateMotion></circle>
+
+      <circle r="3.4" fill="#38bdf8"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1.2s"><mpath href="#pOut1"/></animateMotion></circle>
+      <circle r="3.4" fill="#818cf8"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1.7s"><mpath href="#pOut2"/></animateMotion></circle>
+      <circle r="3.4" fill="#818cf8"><animateMotion dur="2.4s" repeatCount="indefinite" begin="2.2s"><mpath href="#pOut3"/></animateMotion></circle>
     </g>
 
     <!-- Left input nodes -->
@@ -148,8 +170,8 @@
     </g>
     <g class="mono" font-size="14.5" fill="#c9d1d9" text-anchor="middle">
       <text x="742" y="121">linux</text>
-      <text x="742" y="199">browser</text>
-      <text x="742" y="277">android</text>
+      <text x="742" y="199">api</text>
+      <text x="742" y="277">django</text>
     </g>
 
     <!-- Right AI output nodes -->
@@ -164,7 +186,8 @@
       <text x="1090" y="277">mcp</text>
     </g>
 
-    <!-- Central Python hub -->
+    <!-- Central Python hub with expanding radar ring -->
+    <rect class="hub-ring" x="858" y="160" width="116" height="68" rx="14" fill="none" stroke="#5eead4" stroke-width="1.6"/>
     <rect x="858" y="160" width="116" height="68" rx="14" fill="#161b2e" stroke="url(#accent)" stroke-width="2"/>
     <text class="mono" x="916" y="191" font-size="16" font-weight="700" fill="#f0f6fc" text-anchor="middle">python</text>
     <text class="mono" x="916" y="213" font-size="11.5" fill="#5eead4" text-anchor="middle">core engine</text>
