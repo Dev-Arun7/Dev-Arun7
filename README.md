@@ -6,20 +6,7 @@
   <a href="mailto:123arunbalakrishnan@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&amp;logo=gmail&amp;logoColor=818cf8" alt="Email" align="absmiddle"></a>&nbsp;<code>123arunbalakrishnan@gmail.com</code>
 </p>
 
-```python
-class Arun(BaseModel):
-    role = "Software Developer & AI Engineer"
-    os = "Debian Linux · GNOME · Terminal · SSH"
-    builds = ["AI agents", "RAG systems", "MCP servers", "Android RPA", "REST APIs"]
-    core = ["Python", "Django", "LangChain", "LangGraph", "PostgreSQL"]
-
-    def __init__(self) -> None:
-        super().__init__()
-        self.focus = "Agentic AI · RAG · MCP · Evals & Security"
-        self.automation = "Playwright · Selenium · Appium · ADB"
-        self.roots = ["IoT", "Arduino", "Sensors", "Hardware"]
-        print("I don't just use AI. I build the systems behind it.")
-```
+<img src="assets/arun-code.svg" alt="arun.py — class Arun(BaseModel): Software Developer and AI Engineer, Debian Linux, AI agents, RAG systems, MCP servers, Android RPA, REST APIs, Python, Django, LangChain, LangGraph, PostgreSQL, IoT, Arduino, Sensors, Hardware" width="100%">
 
 ## What I build
 
