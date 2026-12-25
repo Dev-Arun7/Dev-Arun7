@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="524" viewBox="0 0 1000 524" role="img" aria-label="arun.py — Python class Arun(BaseModel) profile snippet">
+  <defs>
+    <linearGradient id="edBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131929"/>
+    </linearGradient>
+    <linearGradient id="edAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hlGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.11"/>
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="edClip">
+      <rect width="1000" height="524" rx="14"/>
+    </clipPath>
+    <!-- Line 12 rotating quotes: type -> pause -> backspace -> next (5s each = 25s loop, shuffled order) -->
+    <clipPath id="q1Clip"><rect x="216" y="442" width="0" height="34">
+      <animate attributeName="width" values="0;586;586;0;0" keyTimes="0;0.06;0.148;0.184;1" begin="1.0s" dur="25s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="q2Clip"><rect x="216" y="442" width="0" height="34">
+      <animate attributeName="width" values="0;0;406;406;0;0" keyTimes="0;0.20;0.26;0.348;0.384;1" begin="1.0s" dur="25s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="q3Clip"><rect x="216" y="442" width="0" height="34">
+      <animate attributeName="width" values="0;0;480;480;0;0" keyTimes="0;0.40;0.46;0.548;0.584;1" begin="1.0s" dur="25s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="q4Clip"><rect x="216" y="442" width="0" height="34">
+      <animate attributeName="width" values="0;0;342;342;0;0" keyTimes="0;0.60;0.66;0.748;0.784;1" begin="1.0s" dur="25s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="q5Clip"><rect x="216" y="442" width="0" height="34">
+      <animate attributeName="width" values="0;0;438;438;0;0" keyTimes="0;0.80;0.86;0.948;0.984;1" begin="1.0s" dur="25s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    /* Fast cascade reveal: all 12 lines readable in ~1.3s and stay visible */
+    .ln { opacity: 0; animation: lineIn 0.35s ease-out forwards; }
+    .l1  { animation-delay: 0.05s; }
+    .l2  { animation-delay: 0.13s; }
+    .l3  { animation-delay: 0.21s; }
+    .l4  { animation-delay: 0.29s; }
+    .l5  { animation-delay: 0.37s; }
+    .l6  { animation-delay: 0.45s; }
+    .l7  { animation-delay: 0.53s; }
+    .l8  { animation-delay: 0.61s; }
+    .l9  { animation-delay: 0.69s; }
+    .l10 { animation-delay: 0.77s; }
+    .l11 { animation-delay: 0.85s; }
+    .l12 { animation-delay: 0.93s; }
+
+    /* Gentle active-line highlight stepping smoothly down lines 1..12 */
+    .trace-bar {
+      animation: stepTrace 9.6s ease-in-out infinite 2.6s;
+    }
+
+    /* Subtle top accent sweep */
+    .top-sweep {
+      animation: sweep 5.5s ease-in-out infinite;
+    }
+
+    .cursor {
+      animation: blink 1.05s steps(1) infinite;
+    }
+    .live-dot {
+      animation: dotPulse 2.4s ease-in-out infinite;
+    }
+
+    @keyframes lineIn {
+      from { opacity: 0; transform: translateX(-6px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes stepTrace {
+      0%, 6%   { transform: translateY(0px);   opacity: 1; }
+      9%, 14%  { transform: translateY(32px);  opacity: 1; }
+      17%, 22% { transform: translateY(64px);  opacity: 1; }
+      25%, 30% { transform: translateY(96px);  opacity: 1; }
+      33%, 38% { transform: translateY(128px); opacity: 1; }
+      41%, 46% { transform: translateY(192px); opacity: 1; }
+      49%, 54% { transform: translateY(224px); opacity: 1; }
+      57%, 62% { transform: translateY(256px); opacity: 1; }
+      65%, 70% { transform: translateY(288px); opacity: 1; }
+      73%, 78% { transform: translateY(320px); opacity: 1; }
+      81%, 94% { transform: translateY(352px); opacity: 1; }
+      97%, 100%{ transform: translateY(0px);   opacity: 0.4; }
+    }
+
+    @keyframes sweep {
+      0%   { transform: translateX(-260px); }
+      50%  { transform: translateX(1000px); }
+      100% { transform: translateX(-260px); }
+    }
+
+    @keyframes blink {
+      0%, 49%   { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.45; }
+      50%      { opacity: 1; }
+    }
+
+    /* Syntax colors (cohesive GitHub Dark + teal/sky/indigo palette) */
+    .kw   { fill: #ff7b72; }
+    .cls  { fill: #fbbf24; }
+    .type { fill: #38bdf8; }
+    .fn   { fill: #818cf8; }
+    .str  { fill: #7ce8d8; }
+    .attr { fill: #c9d1d9; }
+    .op   { fill: #8b949e; }
+    .num  { fill: #484f58; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ln { opacity: 1; transform: none; animation: none; }
+      .trace-bar, .top-sweep, .cursor, .live-dot { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#edClip)">
+    <rect width="1000" height="524" fill="url(#edBg)"/>
+
+    <!-- Editor header bar -->
+    <rect width="1000" height="44" fill="#161b22"/>
+    <line x1="0" y1="44" x2="1000" y2="44" stroke="#30363d" stroke-width="1"/>
+
+    <!-- Subtle active tab -->
+    <rect x="86" y="7" width="128" height="37" rx="7" fill="#0d1117"/>
+    <rect x="86" y="40" width="128" height="4" fill="#0d1117"/>
+    <rect x="86" y="7" width="128" height="2.5" rx="1" fill="url(#edAccent)"/>
+    <circle cx="105" cy="25.5" r="4.5" fill="#5eead4"/>
+    <text class="mono" x="119" y="30.5" font-size="14.5" fill="#f0f6fc">arun.py</text>
+
+    <!-- Window dots -->
+    <circle cx="26" cy="22" r="5.5" fill="#ff5f56" fill-opacity="0.85"/>
+    <circle cx="44" cy="22" r="5.5" fill="#ffbd2e" fill-opacity="0.85"/>
+    <circle cx="62" cy="22" r="5.5" fill="#27c93f" fill-opacity="0.85"/>
+
+    <!-- Right status info -->
+    <text class="mono" x="910" y="27" font-size="13.5" fill="#8b949e" text-anchor="end">Python · Pydantic</text>
+    <circle class="live-dot" cx="929" cy="22.5" r="4" fill="#5eead4"/>
+    <text class="mono" x="941" y="27" font-size="13.5" fill="#5eead4">UTF-8</text>
+
+    <!-- Animated top border accent sweep -->
+    <rect class="top-sweep" x="0" y="0" width="260" height="2.5" fill="url(#scanLine)"/>
+
+    <!-- Subtle line-number gutter divider -->
+    <line x1="54" y1="44" x2="54" y2="524" stroke="#30363d" stroke-opacity="0.45"/>
+
+    <!-- Gliding active-line trace highlight (base aligned to line 1: y=92..124, 48px padding top & bottom) -->
+    <g class="trace-bar">
+      <rect x="55" y="92" width="945" height="32" fill="url(#hlGrad)"/>
+      <rect x="53" y="95" width="3" height="26" rx="1.5" fill="#5eead4"/>
+    </g>
+
+    <!-- Line 1 (baseline y=114, step=32) -->
+    <g class="ln l1 mono" font-size="17.5">
+      <text class="num" x="42" y="114" text-anchor="end">1</text>
+      <text x="68" y="114"><tspan class="kw">class</tspan> <tspan class="cls">Arun</tspan><tspan class="op">(</tspan><tspan class="type">BaseModel</tspan><tspan class="op">):</tspan></text>
+    </g>
+
+    <!-- Line 2 -->
+    <g class="ln l2 mono" font-size="17.5">
+      <text class="num" x="42" y="146" text-anchor="end">2</text>
+      <text x="68" y="146" xml:space="preserve">    <tspan class="attr">role</tspan><tspan class="op">: </tspan><tspan class="type">str</tspan><tspan class="op"> = </tspan><tspan class="str">"Software Developer &amp; AI Engineer"</tspan></text>
+    </g>
+
+    <!-- Line 3 -->
+    <g class="ln l3 mono" font-size="17.5">
+      <text class="num" x="42" y="178" text-anchor="end">3</text>
+      <text x="68" y="178" xml:space="preserve">    <tspan class="attr">os</tspan><tspan class="op">: </tspan><tspan class="type">str</tspan><tspan class="op"> = </tspan><tspan class="str">"Debian Linux · GNOME · Terminal · SSH"</tspan></text>
+    </g>
+
+    <!-- Line 4 -->
+    <g class="ln l4 mono" font-size="17.5">
+      <text class="num" x="42" y="210" text-anchor="end">4</text>
+      <text x="68" y="210" xml:space="preserve">    <tspan class="attr">builds</tspan><tspan class="op">: </tspan><tspan class="type">list</tspan><tspan class="op">[</tspan><tspan class="type">str</tspan><tspan class="op">] = [</tspan><tspan class="str">"AI agents"</tspan><tspan class="op">, </tspan><tspan class="str">"RAG"</tspan><tspan class="op">, </tspan><tspan class="str">"MCP servers"</tspan><tspan class="op">, </tspan><tspan class="str">"RPA"</tspan><tspan class="op">, </tspan><tspan class="str">"REST APIs"</tspan><tspan class="op">]</tspan></text>
+    </g>
+
+    <!-- Line 5 -->
+    <g class="ln l5 mono" font-size="17.5">
+      <text class="num" x="42" y="242" text-anchor="end">5</text>
+      <text x="68" y="242" xml:space="preserve">    <tspan class="attr">core</tspan><tspan class="op">: </tspan><tspan class="type">list</tspan><tspan class="op">[</tspan><tspan class="type">str</tspan><tspan class="op">] = [</tspan><tspan class="str">"Python"</tspan><tspan class="op">, </tspan><tspan class="str">"Django"</tspan><tspan class="op">, </tspan><tspan class="str">"LangChain"</tspan><tspan class="op">, </tspan><tspan class="str">"LangGraph"</tspan><tspan class="op">, </tspan><tspan class="str">"PostgreSQL"</tspan><tspan class="op">]</tspan></text>
+    </g>
+
+    <!-- Line 6 (blank line) -->
+    <g class="ln l6 mono" font-size="17.5">
+      <text class="num" x="42" y="274" text-anchor="end">6</text>
+    </g>
+
+    <!-- Line 7 -->
+    <g class="ln l7 mono" font-size="17.5">
+      <text class="num" x="42" y="306" text-anchor="end">7</text>
+      <text x="68" y="306" xml:space="preserve">    <tspan class="kw">def</tspan> <tspan class="fn">__init__</tspan><tspan class="op">(</tspan><tspan class="kw">self</tspan><tspan class="op">) -&gt; </tspan><tspan class="type">None</tspan><tspan class="op">:</tspan></text>
+    </g>
+
+    <!-- Line 8 -->
+    <g class="ln l8 mono" font-size="17.5">
+      <text class="num" x="42" y="338" text-anchor="end">8</text>
+      <text x="68" y="338" xml:space="preserve">        <tspan class="kw">super</tspan><tspan class="op">().</tspan><tspan class="fn">__init__</tspan><tspan class="op">()</tspan></text>
+    </g>
+
+    <!-- Line 9 -->
+    <g class="ln l9 mono" font-size="17.5">
+      <text class="num" x="42" y="370" text-anchor="end">9</text>
+      <text x="68" y="370" xml:space="preserve">        <tspan class="kw">self</tspan><tspan class="op">.</tspan><tspan class="attr">focus</tspan><tspan class="op"> = </tspan><tspan class="str">"Agentic AI · RAG · MCP · Evals &amp; Security"</tspan></text>
+    </g>
+
+    <!-- Line 10 -->
+    <g class="ln l10 mono" font-size="17.5">
+      <text class="num" x="42" y="402" text-anchor="end">10</text>
+      <text x="68" y="402" xml:space="preserve">        <tspan class="kw">self</tspan><tspan class="op">.</tspan><tspan class="attr">automation</tspan><tspan class="op"> = </tspan><tspan class="str">"Playwright · Selenium · Appium · ADB"</tspan></text>
+    </g>
+
+    <!-- Line 11 -->
+    <g class="ln l11 mono" font-size="17.5">
+      <text class="num" x="42" y="434" text-anchor="end">11</text>
+      <text x="68" y="434" xml:space="preserve">        <tspan class="kw">self</tspan><tspan class="op">.</tspan><tspan class="attr">roots</tspan><tspan class="op"> = [</tspan><tspan class="str">"IoT"</tspan><tspan class="op">, </tspan><tspan class="str">"Arduino"</tspan><tspan class="op">, </tspan><tspan class="str">"Sensors"</tspan><tspan class="op">, </tspan><tspan class="str">"Hardware"</tspan><tspan class="op">]</tspan></text>
+    </g>
+
+    <!-- Line 12: print( cascades in cleanly, quote types -> pauses -> deletes -> rotates -->
+    <g class="ln l12 mono" font-size="17.5">
+      <text class="num" x="42" y="466" text-anchor="end">12</text>
+      <text x="68" y="466" xml:space="preserve">        <tspan class="fn">print</tspan><tspan class="op">(</tspan></text>
+    </g>
+
+    <g class="mono" font-size="17.5" clip-path="url(#q1Clip)">
+      <text x="216" y="466"><tspan class="str">"I don't just prompt AI. I build what makes it work."</tspan><tspan class="op">)</tspan></text>
+    </g>
+    <g class="mono" font-size="17.5" clip-path="url(#q2Clip)">
+      <text x="216" y="466"><tspan class="str">"Born curious. Built to experiment."</tspan><tspan class="op">)</tspan></text>
+    </g>
+    <g class="mono" font-size="17.5" clip-path="url(#q3Clip)">
+      <text x="216" y="466"><tspan class="str">"I build things just to see how they work."</tspan><tspan class="op">)</tspan></text>
+    </g>
+    <g class="mono" font-size="17.5" clip-path="url(#q4Clip)">
+      <text x="216" y="466"><tspan class="str">"Think. Build. Break. Repeat."</tspan><tspan class="op">)</tspan></text>
+    </g>
+    <g class="mono" font-size="17.5" clip-path="url(#q5Clip)">
+      <text x="216" y="466"><tspan class="str">"Rooted in curiosity. Powered by code."</tspan><tspan class="op">)</tspan></text>
+    </g>
+
+    <!-- Single blinking cursor tracking type-in, hold, and backspace delete across all 5 quotes -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="1" to="1" begin="1.0s" dur="0.01s" fill="freeze"/>
+      <rect class="cursor" x="216" y="449" width="9.9" height="21.2" rx="1.6" fill="#5eead4">
+        <animate attributeName="x"
+          values="216;791;791;216;216; 614;614;216;216; 687;687;216;216; 550;550;216;216; 646;646;216;216"
+          keyTimes="0;0.06;0.148;0.184;0.20; 0.26;0.348;0.384;0.40; 0.46;0.548;0.584;0.60; 0.66;0.748;0.784;0.80; 0.86;0.948;0.984;1"
+          begin="1.0s" dur="25s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="998.5" height="522.5" rx="13.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
